@@ -23,8 +23,6 @@ After initialization, add image credits to any `<img>` tags in your presentation
 
 `<img src="Barack_Obama.jpg" data-credit="Wikimedia Commons"/>`
 
-`<img src="photo_of_me.jpg" data-credit="Photo by the author"/>`
-
 You can even do HTML crimes:
 
 `<img src="photo-with-a-cc-by-license.jpg" data-credit="Photo by a person whose image terms require me to link to their <a href='https://neocities.org'>website</a>">`
