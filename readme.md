@@ -33,4 +33,4 @@ Then, anywhere in the presentation, add a div with the id #photocredits. The plu
 
 The div is unstyled, but you may of course style it to match your presentation.
 
-See a demo!
+See a demo: [Live demo](https://rkaufman13.github.io/revealjs-image-credits/demo.html)
